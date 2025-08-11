@@ -1,0 +1,65 @@
+.BG-color {
+  background-color: #085070;
+  text-align: center;
+  color: white;
+}
+.puppy-lovers {
+  padding-top: 27px;
+  padding-bottom: 24px;
+  margin-bottom: 0%;
+}
+.banner img {
+  width: 100%;
+}
+.puppy-1,
+.missing-puppy,
+.puppy-2 {
+  width: 33%;
+}
+.puppy-1 img,
+.missing-puppy img,
+.puppy-2 img {
+  width: 100%;
+}
+.fixed-container {
+  width: 960px;
+  margin: 0 auto;
+  display: flex;
+}
+
+.banner {
+  margin-bottom: 84px;
+}
+.missing-puppy {
+  background-color: #f04d65;
+  margin: 0 1%;
+}
+.missing-puppy-wraper {
+  font-size: 44px;
+  padding: 86px 50px 45px;
+  text-align: center;
+}
+.more-puppy {
+  margin-top: 50px;
+}
+.more-puppy h1 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+.puppy-wraper {
+  display: flex;
+  margin: 0 auto;
+  width: 960px;
+}
+.puppy-3 {
+  margin-right: 30px;
+}
+.puppy-4 {
+  margin-left: 30px;
+}
+.footer {
+  margin-top: 75px;
+  padding-top: 100px;
+  padding-bottom: 125px;
+}
